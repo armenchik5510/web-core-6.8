@@ -58,12 +58,13 @@ h2 {
   margin-top: 24px;
   padding-left: 16px;
   scrollbar-width: none;
+  gap: 16px;
 }
 .nav label {
   flex-shrink: 0;
   white-space: nowrap;
   height: 40px;
-  padding-left: 16px;
+  padding: 8px;
   background-color: #f8f8f8;
   border: 2px solid #f8f8f8;
   font-size: 16px;
@@ -114,6 +115,10 @@ h2 {
 .read-more img {
   width: 24px;
   height: 24px;
+  transition: transform 0.3s ease;
+}
+.dop-text:checked ~ .read-more img {
+  transform: rotate(180deg);
 }
 .about-img {
   display: block;
@@ -183,10 +188,10 @@ h2 {
   .head {
     display: none;
   }
-  h2{
+  h2 {
     margin-top: 42px;
   }
-  .main{
+  .main {
     min-height: 535px;
   }
 
